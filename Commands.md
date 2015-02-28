@@ -37,7 +37,7 @@
         <dynamic_texture stage_id="0" name="ActualFrameBuffer" texture_width_as_frame_buffer="true" format_type="A8R8G8B8"/>
     </capture_frame_buffer>
     
-    <set_pool_renderable_objects_technique pool="FOG_pool_renderable_object_technique"/>
+    <set_pool_renderable_objects_technique pool="Fog_pool_renderable_object_technique"/>
     <render_draw_quad active="true">
         <texture stage_id="0" name="ActualFrameBuffer"/>
         <texture stage_id="1" name="DepthMapTexture"/>
@@ -103,14 +103,13 @@
         <texture stage_id="1" name="ActualFrameBuffer"/>
     </render_draw_quad>
 =============================================================================================================================================================
-    FOG
+    PERLIN NOISE
     <capture_frame_buffer>
         <dynamic_texture stage_id="0" name="ActualFrameBuffer" texture_width_as_frame_buffer="true" format_type="A8R8G8B8"/>
     </capture_frame_buffer>
     
-    <set_pool_renderable_objects_technique pool="Fog_pool_renderable_object_technique"/>
+    <set_pool_renderable_objects_technique pool="Perlin_noise_pool_renderable_object_technique"/>
     <render_draw_quad active="true">
         <texture stage_id="0" name="ActualFrameBuffer"/>
-        <texture stage_id="1" name="DepthMapTexture"/>
     </render_draw_quad>
 =============================================================================================================================================================
