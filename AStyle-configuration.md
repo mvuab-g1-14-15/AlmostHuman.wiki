@@ -1,0 +1,1 @@
+--style=allman --indent=spaces=2 --align-pointer=type --align-reference=type --max-code-length=150 --indent-col1-comments --break-blocks --pad-oper --pad-paren-in --pad-header --unpad-paren --break-closing-brackets --remove-brackets --convert-tabs --break-after-logical --mode=c
